@@ -17,11 +17,6 @@ interface ArchiveRowProps {
   year: number;
 }
 
-function capitalizeType(type: string): string {
-  if (type === "ux") return "UX";
-  return type.charAt(0).toUpperCase() + type.slice(1);
-}
-
 export default function ArchiveRow({
   description,
   github,
@@ -39,49 +34,43 @@ export default function ArchiveRow({
     <div
       className={cn(
         "border-l-2 transition-colors duration-150",
-        isExpanded ? "border-border-row-active" : "border-border-row",
+        isExpanded ? "border-border-row-active" : "border-border-row"
       )}
     >
       <button
-        onClick={onToggle}
         aria-expanded={isExpanded}
         className={cn(
           "flex w-full cursor-pointer items-center justify-between px-[18px] py-[14px] text-left transition-colors duration-150",
           isExpanded
             ? "bg-surface-hover"
-            : "bg-surface hover:bg-surface-hover hover:border-l-border-row-active",
+            : "bg-surface hover:bg-surface-hover hover:border-l-border-row-active"
         )}
+        onClick={onToggle}
       >
         <div className="flex items-center gap-3.5">
-          <span className="min-w-[28px] font-mono text-[12px] text-text-faint">
+          <span className="text-text-faint min-w-[28px] font-mono text-[12px]">
             {rowNumber}
           </span>
           <span
             className={cn(
               "text-[14px]",
-              isExpanded
-                ? "font-medium text-text-secondary"
-                : "text-text-body",
+              isExpanded ? "text-text-secondary font-medium" : "text-text-body"
             )}
           >
             {title}
           </span>
-          <span className="rounded-[3px] border border-border-subtle bg-surface-hover px-2 py-px text-[10px] text-text-faint">
+          <span className="border-border-subtle bg-surface-hover text-text-faint rounded-[3px] border px-2 py-px text-[10px]">
             {capitalizeType(type)}
           </span>
         </div>
         <div className="flex items-center gap-3">
-          <span className="text-[11px] text-text-faint">
-            {String(year)}
-          </span>
+          <span className="text-text-faint text-[11px]">{String(year)}</span>
           <ChevronRight
-            size={14}
             className={cn(
               "transition-transform duration-200",
-              isExpanded
-                ? "rotate-90 text-text-ghost"
-                : "text-text-footer",
+              isExpanded ? "text-text-ghost rotate-90" : "text-text-footer"
             )}
+            size={14}
           />
         </div>
       </button>
@@ -89,19 +78,23 @@ export default function ArchiveRow({
       <AnimatePresence initial={false}>
         {isExpanded && (
           <motion.div
-            initial={{ height: 0, opacity: 0 }}
             animate={{ height: "auto", opacity: 1 }}
-            exit={{ height: 0, opacity: 0, transition: { duration: 0.15, ease: "easeIn" } }}
-            transition={{ duration: 0.2, ease: "easeOut" }}
             className="overflow-hidden"
+            exit={{
+              height: 0,
+              opacity: 0,
+              transition: { duration: 0.15, ease: "easeIn" },
+            }}
+            initial={{ height: 0, opacity: 0 }}
+            transition={{ duration: 0.2, ease: "easeOut" }}
           >
-            <div className="border-t border-border-default bg-surface-inset py-4 pr-[18px] pl-[56px]">
-              <p className="mb-3.5 text-[13px] leading-[1.6] text-text-dim">
+            <div className="border-border-default bg-surface-inset border-t py-4 pr-[18px] pl-[56px]">
+              <p className="text-text-dim mb-3.5 text-[13px] leading-[1.6]">
                 {description}
               </p>
 
               <div className="mb-3.5">
-                <span className="rounded-[3px] border border-border-subtle bg-surface-hover px-2 py-px text-[10px] text-text-faint">
+                <span className="border-border-subtle bg-surface-hover text-text-faint rounded-[3px] border px-2 py-px text-[10px]">
                   {capitalizeType(type)}
                 </span>
               </div>
@@ -110,20 +103,20 @@ export default function ArchiveRow({
                 <div className="flex gap-4">
                   {github && (
                     <a
+                      className="border-link-underline text-link hover:text-text-muted border-b pb-px text-[11px] transition-colors duration-150"
                       href={github}
-                      target="_blank"
                       rel="noopener noreferrer"
-                      className="border-b border-link-underline pb-px text-[11px] text-link transition-colors duration-150 hover:text-text-muted"
+                      target="_blank"
                     >
                       GitHub &rarr;
                     </a>
                   )}
                   {link && (
                     <a
+                      className="border-link-underline text-link hover:text-text-muted border-b pb-px text-[11px] transition-colors duration-150"
                       href={link}
-                      target="_blank"
                       rel="noopener noreferrer"
-                      className="border-b border-link-underline pb-px text-[11px] text-link transition-colors duration-150 hover:text-text-muted"
+                      target="_blank"
                     >
                       Live &rarr;
                     </a>
@@ -136,4 +129,9 @@ export default function ArchiveRow({
       </AnimatePresence>
     </div>
   );
+}
+
+function capitalizeType(type: string): string {
+  if (type === "ux") return "UX";
+  return type.charAt(0).toUpperCase() + type.slice(1);
 }

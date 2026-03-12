@@ -4,8 +4,8 @@ export const fadeIn: Variants = {
   hidden: { opacity: 0, y: 8 },
   visible: {
     opacity: 1,
-    y: 0,
     transition: { duration: 0.3, ease: "easeOut" },
+    y: 0,
   },
 };
 
@@ -23,7 +23,7 @@ export const staggerItem: Variants = {
   hidden: { opacity: 0, y: 4 },
   visible: {
     opacity: 1,
-    y: 0,
     transition: { duration: 0.2, ease: "easeOut" },
+    y: 0,
   },
 };
