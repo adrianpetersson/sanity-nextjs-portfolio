@@ -33,8 +33,10 @@ export default function ArchiveRow({
   return (
     <div
       className={cn(
-        "border-l-2 transition-colors duration-150",
-        isExpanded ? "border-border-row-active" : "border-border-row"
+        "group border-l-2 transition-colors duration-150",
+        isExpanded
+          ? "border-border-row-active"
+          : "border-border-row hover:border-border-row-active"
       )}
     >
       <button
@@ -43,7 +45,7 @@ export default function ArchiveRow({
           "flex w-full cursor-pointer items-center justify-between px-[18px] py-[14px] text-left transition-colors duration-150",
           isExpanded
             ? "bg-surface-hover"
-            : "bg-surface hover:bg-surface-hover hover:border-l-border-row-active"
+            : "bg-surface group-hover:bg-surface-hover"
         )}
         onClick={onToggle}
       >
