@@ -1,0 +1,182 @@
+<h2>Three Design Directions</h2>
+<p class="subtitle">Click on the approach that resonates most — or tell me in the terminal</p>
+
+<div class="cards">
+
+  <!-- Approach A -->
+  <div class="card" data-choice="a" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#0d1117;padding:32px 24px;font-family:monospace;min-height:340px;">
+        <!-- Hero -->
+        <div style="border-bottom:1px solid #21262d;padding-bottom:20px;margin-bottom:24px;">
+          <div style="display:flex;align-items:center;gap:16px;margin-bottom:12px;">
+            <div style="width:48px;height:48px;border-radius:50%;background:#1c2128;display:flex;align-items:center;justify-content:center;color:#8b949e;font-size:18px;">AP</div>
+            <div>
+              <div style="color:#e6edf3;font-size:15px;font-weight:600;">Adrian Petersson</div>
+              <div style="color:#8b949e;font-size:12px;">Frontend Developer</div>
+            </div>
+          </div>
+          <div style="color:#8b949e;font-size:11px;line-height:1.5;">Building things for the web. Sometimes they work.</div>
+          <div style="display:flex;gap:12px;margin-top:10px;">
+            <span style="color:#58a6ff;font-size:10px;text-decoration:underline;">GitHub</span>
+            <span style="color:#58a6ff;font-size:10px;text-decoration:underline;">LinkedIn</span>
+            <span style="color:#58a6ff;font-size:10px;text-decoration:underline;">Email</span>
+          </div>
+        </div>
+        <!-- Archive list -->
+        <div style="color:#8b949e;font-size:10px;text-transform:uppercase;letter-spacing:1px;margin-bottom:12px;">Archive</div>
+        <div style="border:1px solid #21262d;border-radius:6px;overflow:hidden;">
+          <div style="padding:10px 14px;border-bottom:1px solid #21262d;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="color:#e6edf3;font-size:12px;">Portfolio Website</div>
+              <div style="color:#8b949e;font-size:10px;">Next.js, Sanity CMS</div>
+            </div>
+            <div style="color:#8b949e;font-size:10px;">2023</div>
+          </div>
+          <div style="padding:10px 14px;border-bottom:1px solid #21262d;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="color:#e6edf3;font-size:12px;">E-commerce Dashboard</div>
+              <div style="color:#8b949e;font-size:10px;">React, TypeScript</div>
+            </div>
+            <div style="color:#8b949e;font-size:10px;">2022</div>
+          </div>
+          <div style="padding:10px 14px;display:flex;justify-content:space-between;align-items:center;">
+            <div>
+              <div style="color:#e6edf3;font-size:12px;">Weather App</div>
+              <div style="color:#8b949e;font-size:10px;">React Native</div>
+            </div>
+            <div style="color:#8b949e;font-size:10px;">2021</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>A: Terminal / GitHub-inspired</h3>
+      <p>Monospace type, muted palette, bordered list rows. Feels like browsing a repo. Compact archive with expandable rows. Minimal but technical.</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>Pros</h4><ul><li>Very on-brand for a developer</li><li>Naturally compact, great for many projects</li><li>Easy to scan</li></ul></div>
+        <div class="cons"><h4>Cons</h4><ul><li>Can feel cold/impersonal</li><li>Less room for visual project previews</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Approach B -->
+  <div class="card" data-choice="b" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#111111;padding:32px 24px;font-family:-apple-system,sans-serif;min-height:340px;">
+        <!-- Hero -->
+        <div style="padding-bottom:24px;margin-bottom:24px;border-bottom:1px solid #222;">
+          <div style="display:flex;align-items:center;gap:14px;margin-bottom:10px;">
+            <img src="https://i.pravatar.cc/44" style="width:44px;height:44px;border-radius:50%;opacity:0.9;" />
+            <div>
+              <div style="color:#fafafa;font-size:15px;font-weight:500;">Adrian Petersson</div>
+              <div style="color:#666;font-size:12px;">Frontend Developer</div>
+            </div>
+          </div>
+          <div style="color:#888;font-size:11px;line-height:1.5;max-width:380px;">Short bio here. Links to GitHub, LinkedIn, email.</div>
+        </div>
+        <!-- Archive -->
+        <div style="display:flex;align-items:center;gap:8px;margin-bottom:16px;">
+          <div style="color:#666;font-size:10px;text-transform:uppercase;letter-spacing:1.5px;">Projects</div>
+          <div style="flex:1;height:1px;background:#222;"></div>
+          <div style="color:#444;font-size:10px;">6 archived</div>
+        </div>
+        <!-- Filing cabinet rows -->
+        <div style="display:flex;flex-direction:column;gap:1px;">
+          <div style="background:#161616;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-left:2px solid #333;cursor:pointer;">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="color:#555;font-size:12px;font-family:monospace;">#01</span>
+              <span style="color:#ccc;font-size:13px;">Portfolio Website</span>
+              <span style="color:#444;font-size:10px;background:#1a1a1a;padding:2px 6px;border-radius:3px;">Next.js</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span style="color:#444;font-size:10px;">2023</span>
+              <span style="color:#333;font-size:14px;">›</span>
+            </div>
+          </div>
+          <div style="background:#161616;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-left:2px solid #333;">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="color:#555;font-size:12px;font-family:monospace;">#02</span>
+              <span style="color:#ccc;font-size:13px;">E-commerce Dashboard</span>
+              <span style="color:#444;font-size:10px;background:#1a1a1a;padding:2px 6px;border-radius:3px;">React</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span style="color:#444;font-size:10px;">2022</span>
+              <span style="color:#333;font-size:14px;">›</span>
+            </div>
+          </div>
+          <div style="background:#161616;padding:12px 16px;display:flex;justify-content:space-between;align-items:center;border-left:2px solid #333;">
+            <div style="display:flex;align-items:center;gap:12px;">
+              <span style="color:#555;font-size:12px;font-family:monospace;">#03</span>
+              <span style="color:#ccc;font-size:13px;">Weather App</span>
+              <span style="color:#444;font-size:10px;background:#1a1a1a;padding:2px 6px;border-radius:3px;">React Native</span>
+            </div>
+            <div style="display:flex;align-items:center;gap:10px;">
+              <span style="color:#444;font-size:10px;">2021</span>
+              <span style="color:#333;font-size:14px;">›</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>B: Minimal Filing Cabinet</h3>
+      <p>Clean rows with numbered entries, subtle left-border accent, tech tags, and expand chevrons. Profile image kept. Feels organised and intentional.</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>Pros</h4><ul><li>Best "filing cabinet" feel</li><li>Numbered entries add structure</li><li>Room for subtle personality</li></ul></div>
+        <div class="cons"><h4>Cons</h4><ul><li>Expand interaction needs careful design</li><li>Slightly more complex to build</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Approach C -->
+  <div class="card" data-choice="c" onclick="toggleSelect(this)">
+    <div class="card-image">
+      <div style="background:#0a0a0a;padding:32px 24px;font-family:-apple-system,sans-serif;min-height:340px;">
+        <!-- Hero -->
+        <div style="margin-bottom:28px;">
+          <div style="color:#fafafa;font-size:18px;font-weight:300;letter-spacing:-0.5px;">Adrian Petersson</div>
+          <div style="color:#525252;font-size:12px;margin-top:4px;">Frontend Developer</div>
+          <div style="color:#404040;font-size:11px;margin-top:8px;line-height:1.5;">A short bio. Links below.</div>
+          <div style="display:flex;gap:16px;margin-top:10px;">
+            <span style="color:#525252;font-size:10px;border-bottom:1px solid #333;">gh</span>
+            <span style="color:#525252;font-size:10px;border-bottom:1px solid #333;">li</span>
+            <span style="color:#525252;font-size:10px;border-bottom:1px solid #333;">mail</span>
+          </div>
+        </div>
+        <!-- Divider -->
+        <div style="height:1px;background:linear-gradient(to right,#222,transparent);margin-bottom:20px;"></div>
+        <!-- Timeline archive -->
+        <div style="padding-left:20px;border-left:1px solid #1a1a1a;">
+          <div style="margin-bottom:16px;position:relative;">
+            <div style="position:absolute;left:-24px;top:4px;width:7px;height:7px;border-radius:50%;background:#262626;border:1px solid #333;"></div>
+            <div style="color:#404040;font-size:9px;text-transform:uppercase;letter-spacing:1px;">2023</div>
+            <div style="color:#a3a3a3;font-size:13px;margin-top:3px;">Portfolio Website</div>
+            <div style="color:#333;font-size:10px;margin-top:2px;">Next.js · Sanity</div>
+          </div>
+          <div style="margin-bottom:16px;position:relative;">
+            <div style="position:absolute;left:-24px;top:4px;width:7px;height:7px;border-radius:50%;background:#262626;border:1px solid #333;"></div>
+            <div style="color:#404040;font-size:9px;text-transform:uppercase;letter-spacing:1px;">2022</div>
+            <div style="color:#a3a3a3;font-size:13px;margin-top:3px;">E-commerce Dashboard</div>
+            <div style="color:#333;font-size:10px;margin-top:2px;">React · TypeScript</div>
+          </div>
+          <div style="margin-bottom:16px;position:relative;">
+            <div style="position:absolute;left:-24px;top:4px;width:7px;height:7px;border-radius:50%;background:#262626;border:1px solid #333;"></div>
+            <div style="color:#404040;font-size:9px;text-transform:uppercase;letter-spacing:1px;">2021</div>
+            <div style="color:#a3a3a3;font-size:13px;margin-top:3px;">Weather App</div>
+            <div style="color:#333;font-size:10px;margin-top:2px;">React Native</div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="card-body">
+      <h3>C: Timeline Archive</h3>
+      <p>Vertical timeline with year markers, no profile image. Ultra-minimal — almost like a CV. Gradient dividers and dot markers for subtle visual interest.</p>
+      <div class="pros-cons">
+        <div class="pros"><h4>Pros</h4><ul><li>Most minimal/elegant</li><li>Chronological flow reads naturally</li><li>Very fast to scan</li></ul></div>
+        <div class="cons"><h4>Cons</h4><ul><li>Least personality</li><li>No images at all</li><li>Could feel too sparse</li></ul></div>
+      </div>
+    </div>
+  </div>
+
+</div>
