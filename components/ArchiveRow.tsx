@@ -14,7 +14,7 @@ interface ArchiveRowProps {
   onToggle: () => void;
   title: string;
   type: string;
-  year: number;
+  year?: number;
 }
 
 export default function ArchiveRow({
@@ -66,7 +66,9 @@ export default function ArchiveRow({
           </span>
         </div>
         <div className="flex items-center gap-3">
-          <span className="text-text-faint text-[11px]">{String(year)}</span>
+          <span className="text-text-faint text-[11px]">
+            {year ? String(year) : "—"}
+          </span>
           <ChevronRight
             className={cn(
               "transition-transform duration-200",
@@ -94,12 +96,6 @@ export default function ArchiveRow({
               <p className="text-text-dim mb-3.5 text-[13px] leading-[1.6]">
                 {description}
               </p>
-
-              <div className="mb-3.5">
-                <span className="border-border-subtle bg-surface-hover text-text-faint rounded-[3px] border px-2 py-px text-[10px]">
-                  {capitalizeType(type)}
-                </span>
-              </div>
 
               {(github || link) && (
                 <div className="flex gap-4">

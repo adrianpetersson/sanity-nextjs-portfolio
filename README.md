@@ -1,9 +1,11 @@
-# 🚀Next JS 12, Sanity CMS and Styled Components based portfolio
-<br>
-<p> Live website can be found at https://adrianpetersson.com/</p>
+# Portfolio — Adrian Petersson
+
+Personal portfolio site at [adrianpetersson.com](https://adrianpetersson.com/).
 
 ### Tech
-- 🔥 Next.js
-- 🎨 Styled Components
-- ✏️ Sanity CMS
 
+- Next.js 15 (App Router)
+- Sanity CMS
+- Tailwind CSS v4
+- Framer Motion
+- TypeScript

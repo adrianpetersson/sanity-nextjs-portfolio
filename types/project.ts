@@ -6,5 +6,5 @@ export interface Project {
   link?: string;
   title: string;
   type: string;
-  year: number;
+  year?: number;
 }

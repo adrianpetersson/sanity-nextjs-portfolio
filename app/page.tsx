@@ -5,9 +5,14 @@ import { sanityClient } from "@/sanity";
 import { type Project } from "@/types/project";
 
 export default async function Home() {
-  const projects: Project[] = await sanityClient.fetch(
-    '*[_type == "project"]{ _id, title, description, type, year, github, link, id }'
-  );
+  let projects: Project[] = [];
+  try {
+    projects = await sanityClient.fetch(
+      '*[_type == "project"]{ _id, title, description, type, year, github, link, id }'
+    );
+  } catch {
+    // Sanity fetch failed — render with empty project list
+  }
 
   return (
     <main>
