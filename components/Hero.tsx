@@ -44,17 +44,11 @@ export default function Hero() {
         </a>
         <a
           className="border-link-underline text-link hover:text-text-muted border-b pb-px text-[12px] transition-colors duration-150"
-          href="https://linkedin.com/in/adrianpetersson"
+          href="https://www.linkedin.com/in/adrian-petersson-65b746216/"
           rel="noopener noreferrer"
           target="_blank"
         >
           LinkedIn
-        </a>
-        <a
-          className="border-link-underline text-link hover:text-text-muted border-b pb-px text-[12px] transition-colors duration-150"
-          href="mailto:adrian@example.com"
-        >
-          Email
         </a>
       </div>
 
