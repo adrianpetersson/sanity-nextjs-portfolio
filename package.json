@@ -11,13 +11,7 @@
     "prepare": "husky install"
   },
   "dependencies": {
-    "@formspree/react": "^2.5.1",
-    "@radix-ui/react-alert-dialog": "^1.1.15",
-    "@radix-ui/react-navigation-menu": "^1.2.14",
-    "@radix-ui/react-slot": "^1.2.4",
     "@sanity-image/url-builder": "^1.0.0",
-    "@sanity/block-content-to-react": "^3.0.0",
-    "class-variance-authority": "^0.7.1",
     "clsx": "^2.1.1",
     "framer-motion": "^11.11.11",
     "lucide-react": "^0.554.0",
@@ -25,13 +19,7 @@
     "next-sanity": "^9.8.14",
     "react": "^18.3.1",
     "react-dom": "^18.3.1",
-    "react-hook-form": "^7.53.2",
-    "react-icons": "^5.3.0",
-    "react-intersection-observer": "^9.13.1",
-    "recharts": "^2.15.4",
-    "styled-components": "^6.1.13",
-    "tailwind-merge": "^3.4.0",
-    "tailwindcss-animate": "^1.0.7"
+    "tailwind-merge": "^3.4.0"
   },
   "devDependencies": {
     "@eslint-react/eslint-plugin": "^2.3.9",
