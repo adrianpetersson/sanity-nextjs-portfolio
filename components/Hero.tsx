@@ -28,8 +28,8 @@ export default function Hero() {
 
       {/* Bio */}
       <p className="text-text-muted mb-4 max-w-[460px] text-[13px] leading-[1.6]">
-        Building things for the web. Focused on React, TypeScript, and making
-        interfaces that feel right.
+        Frontend developer with 5 years of experience building e-commerce and
+        mobile products with Next.js, React, and TypeScript. Based in Malmö.
       </p>
 
       {/* Links */}
