@@ -29,11 +29,14 @@ export default function Hero() {
       {/* Bio */}
       <p className="text-text-muted mb-4 max-w-[460px] text-[13px] leading-[1.6]">
         Frontend developer with 5 years of experience building e-commerce and
-        mobile products with Next.js, React, and TypeScript. Based in Malmö.
+        mobile products with Next.js, React, and TypeScript.
       </p>
 
-      {/* Links */}
-      <div className="flex gap-5">
+      {/* Location + Links */}
+      <div className="flex items-center gap-5">
+        <span className="border-border-subtle bg-surface text-text-faint rounded-[3px] border px-2 py-px text-[11px]">
+          Lund, Sweden
+        </span>
         <a
           className="border-link-underline text-link hover:text-text-muted border-b pb-px text-[12px] transition-colors duration-150"
           href="https://github.com/adrianpetersson"
