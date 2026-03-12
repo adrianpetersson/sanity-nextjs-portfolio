@@ -1,37 +1,29 @@
 import { Variants } from "framer-motion";
 
-export const popup: Variants = {
-  hidden: { opacity: 0, y: 100 },
+export const fadeIn: Variants = {
+  hidden: { opacity: 0, y: 8 },
   visible: {
     opacity: 1,
-    transition: {
-      delay: 0.3,
-      delayChildren: 0.5,
-      staggerChildren: 0.3,
-      type: "spring",
-    },
     y: 0,
+    transition: { duration: 0.3, ease: "easeOut" },
   },
 };
 
-export const sweepin: Variants = {
-  hidden: { opacity: 0, x: -200 },
+export const staggerContainer: Variants = {
+  hidden: { opacity: 0 },
   visible: {
     opacity: 1,
     transition: {
-      delay: 0.3,
-      delayChildren: 0.5,
-      staggerChildren: 0.3,
-      type: "spring",
+      staggerChildren: 0.05,
     },
-    x: 0,
   },
 };
 
-export const childAnimation: Variants = {
-  hidden: { opacity: 0, x: -100 },
-  transition: {
-    type: "spring",
+export const staggerItem: Variants = {
+  hidden: { opacity: 0, y: 4 },
+  visible: {
+    opacity: 1,
+    y: 0,
+    transition: { duration: 0.2, ease: "easeOut" },
   },
-  visible: { opacity: 1, x: 0 },
 };
