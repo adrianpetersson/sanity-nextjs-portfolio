@@ -37,5 +37,6 @@ yarn-error.log*
 # vercel
 .vercel
 
-# superpowers brainstorm artifacts
+# superpowers artifacts
 .superpowers/
+docs/superpowers/
