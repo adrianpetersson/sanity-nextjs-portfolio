@@ -40,3 +40,10 @@ yarn-error.log*
 # superpowers artifacts
 .superpowers/
 docs/superpowers/
+
+# blender (rebuilt by blender/build_island.py + bake_export.py)
+blender/*.blend
+blender/*.blend1
+
+# typescript
+tsconfig.tsbuildinfo
